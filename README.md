@@ -1,8 +1,10 @@
 # Personajes y misiones en Prolog
 
-¿Qué misiones puede aceptar Elara en el nivel 5? Esta base de conocimiento representa personajes, misiones e inventarios mediante hechos. Las reglas permiten consultar esos datos y generar reportes.
+Materia: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
 
 ## Capturas / Demo
+
+![Vista de los resultados de ejecución](docs/screenshots/main.png)
 
 Consultas para SWI-Prolog y resultados esperados. La consola muestra el indicador `?-`.
 
@@ -45,15 +47,20 @@ Prueba las consultas de la demo. Pulsa Enter para aceptar una respuesta. Para sa
 ## Métricas de Progreso
 
 | Indicador | Valor |
-|---|---|
-| Commits al añadir este README | 2 |
-| Issues / PRs fusionados | [Issues](https://github.com/brichang625/videojuego/issues) · [PRs fusionados](https://github.com/brichang625/videojuego/pulls?q=is%3Apr+is%3Amerged) |
+|---|---:|
+| [Commits totales](https://github.com/brichang625/videojuego/commits/main/) | 3 |
+| [Issues](https://github.com/brichang625/videojuego/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/videojuego/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
 | Cobertura de pruebas | Sin medir |
-| Verificación manual | 3 consultas comprobadas |
-| Última actualización | 2026-12-16 |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
 
 ## Reflexión y Aprendizajes
 
-Separar los hechos de las reglas permite consultar otra misión con solo cambiar el identificador. La búsqueda de objetos compartidos muestra cómo una misma variable relaciona dos listas mediante `member/2`.
+- **Habilidades desarrolladas.** Aprendí a expresar relaciones como reglas y a calcular un resultado recursivo a partir de un caso base.
 
-La regla `puede_aceptar/2` solo compara niveles. Por ejemplo, Rin supera el nivel de la misión m2, pero le falta el escudo. Una mejora sería comprobar cada objeto de `requiere/2` antes de generar el reporte.
+- **Qué funcionó bien.** Compartir la variable Objeto entre dos consultas de inventario permitió encontrar la poción de Elara y Rin sin recorrer las listas manualmente.
+
+- **Qué se podría mejorar.** Rin supera el nivel de la misión m2, pero le falta el escudo. Ampliaría la regla de aceptación para comprobar todos los objetos requeridos.
+
+- **Conceptos clave aplicados.** Unificación, retroceso, pertenencia a listas y recursión.
